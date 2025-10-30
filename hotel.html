@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Hotel | Your Perfect Getaway</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Hotel Logo">
+                <span>LUXURY HOTEL</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#rooms">Rooms</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="book-btn">Book Now</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Experience Luxury Like Never Before</h1>
+            <p>Indulge in world-class comfort and impeccable service at our premier hotel</p>
+            <div class="cta-buttons">
+                <button class="primary-btn">View Rooms</button>
+                <button class="secondary-btn">Virtual Tour</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <h2>Our Luxurious Rooms</h2>
+            <div class="room-grid">
+                <div class="room-card">
+                    <img src="images/room1.jpg" alt="Deluxe Room">
+                    <div class="room-info">
+                        <h3>Deluxe Room</h3>
+                        <p>Spacious room with city view</p>
+                        <div class="room-features">
+                            <span>2 Guests</span>
+                            <span>1 King Bed</span>
+                            <span>30 m²</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$189</span>
+                            <span class="per-night">per night</span>
+                        </div>
+                        <button class="book-room-btn">Book Now</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <img src="images/room2.jpg" alt="Executive Suite">
+                    <div class="room-info">
+                        <h3>Executive Suite</h3>
+                        <p>Luxury suite with ocean view</p>
+                        <div class="room-features">
+                            <span>4 Guests</span>
+                            <span>1 King + Sofa Bed</span>
+                            <span>65 m²</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$349</span>
+                            <span class="per-night">per night</span>
+                        </div>
+                        <button class="book-room-btn">Book Now</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <img src="images/room3.jpg" alt="Presidential Villa">
+                    <div class="room-info">
+                        <h3>Presidential Villa</h3>
+                        <p>Ultimate luxury with private pool</p>
+                        <div class="room-features">
+                            <span>6 Guests</span>
+                            <span>3 Bedrooms</span>
+                            <span>180 m²</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$899</span>
+                            <span class="per-night">per night</span>
+                        </div>
+                        <button class="book-room-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="amenities">
+        <div class="container">
+            <h2>Hotel Amenities</h2>
+            <div class="amenities-grid">
+                <div class="amenity">
+                    <div class="icon">🏊</div>
+                    <h3>Swimming Pool</h3>
+                    <p>Olympic-sized pool with poolside bar</p>
+                </div>
+                <div class="amenity">
+                    <div class="icon">💆</div>
+                    <h3>Spa & Wellness</h3>
+                    <p>Full-service spa with massage therapies</p>
+                </div>
+                <div class="amenity">
+                    <div class="icon">🍽️</div>
+                    <h3>Fine Dining</h3>
+                    <p>3 restaurants featuring international cuisine</p>
+                </div>
+                <div class="amenity">
+                    <div class="icon">🏋️</div>
+                    <h3>Fitness Center</h3>
+                    <p>24/7 gym with modern equipment</p>
+                </div>
+                <div class="amenity">
+                    <div class="icon">🚗</div>
+                    <h3>Airport Shuttle</h3>
+                    <p>Complimentary shuttle service</p>
+                </div>
+                <div class="amenity">
+                    <div class="icon">👶</div>
+                    <h3>Kids Club</h3>
+                    <p>Supervised activities for children</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form id="reservation-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="checkin" required>
+                                <label for="checkin">Check-in</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" id="checkout" required>
+                                <label for="checkout">Check-out</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Select Room Type</option>
+                                <option value="deluxe">Deluxe Room</option>
+                                <option value="executive">Executive Suite</option>
+                                <option value="presidential">Presidential Villa</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Special Requests" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Reservation</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>For inquiries and reservations, contact us:</p>
+                    <ul>
+                        <li>📍 123 Luxury Avenue, Paradise City</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>✉️ info@luxuryhotel.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Luxury Hotel. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
